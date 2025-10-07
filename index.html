@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Weather app</title>
+
+  <link rel="stylesheet" href="./assets/css/main.css">
+
+</head>
+
+<body>
+
+  <!-- Início menu bar -->
+  <header>
+    <img src="./assets/images/logo.svg" alt="Logo do site sobre metereologia">
+
+    <nav class="settings">
+      <a href="/"><img src="./assets/images/icon-units.svg" alt="Ícone"> Units <img
+          src="./assets/images/icon-dropdown.svg" alt="Seta"></a>
+      <ul class="nav-list">
+        <li>Suitch to Imperial</li>
+        <li>
+          <ul class="subtitle-list" id="temperature">
+            <span>Temperature</span>
+            <li>Celsius (°C)</li>
+            <li>Fahrenheit (°F)</li>
+          </ul>
+        </li>
+
+        <li>
+          <ul class="subtitle-list" id="windSpeed">
+            <span>Wind Speed</span>
+            <li>km/h</li>
+            <li>mph</li>
+          </ul>
+        </li>
+
+        <li>
+          <ul class="subtitle-list" id="precipitation">
+            <span>Precipitation</span>
+            <li>milimeters (mm)</li>
+          </ul>
+        </li>
+
+      </ul>
+    </nav>
+  </header>
+  <!-- Fim menu bar -->
+
+  <!-- Text Title -->
+  <h1>How's the sky looking today</h1>
+  
+  <!-- Início Div search -->
+  <div class="div-search">
+    <div class="input-search">
+      <img src="./assets/images/icon-search.svg" alt="icon search">
+      <input type="text" name="input-city" id="inputCity" placeholder="Search for a place...">
+    </div>
+    
+    <button type="button" onclick="searchCity()">Search</button>
+  </div>
+  <!-- Fim Div search -->
+  
+  <!-- Início Context -->
+  <main>
+  
+    <!-- Início Exib left (resumo diário, detalhes do dia, geral da semana) -->
+    <article class="exib-left">
+    
+      <!-- Resumo diário -->
+      <div class="apresentation">
+        <div class="name">
+          <h4 id="nameCity" class="name-city">Berlin, Germany</h4>
+          <p class="date" id="date">Tuesday, Aug 5, 2025</span>
+        </div>
+        
+        <div class="grau">
+          <img src="./assets/images/icon-sunny.webp" alt="">
+          <h1>20°</h1>
+        </div>
+      </div>
+      
+      <!-- Detalhes do dia -->
+      <div class="details-atual">
+        <div class="box">
+          <span>Feels Like</span>
+          <h4>18°</h4>
+        </div>
+        
+        <div class="box">
+          <span>Humidity</span>
+          <h4>46%</h4>
+        </div>
+        
+        <div class="box">
+          <span>Wind</span>
+          <h4>14 km/h</h4>
+        </div>
+        
+        <div class="box">
+          <span>Precititation</span>
+          <h4>0 mm</h4>
+        </div>
+      </div>
+      
+      <!-- Geral da semana -->
+      <div class="general-forecast">
+        <h5>Daily forecast</h5>
+        
+        <div class="box">
+          <span>Tue</span>
+          <img src="./assets/images/icon-partly-cloudy.webp" alt="">
+          
+          <div class="min-max-day">
+            <p class="min-temperature-day">20°</span>
+            <p class="max-temperature-day">25°</span>
+          </div>
+        </div>
+        
+        <div class="box">
+          <span>Wind</span>
+          <img src="./assets/images/icon-partly-cloudy.webp" alt="">
+          
+          <div class="min-max-day">
+            <p class="min-temperature-day">20°</span>
+            <p class="max-temperature-day">25°</span>
+          </div>
+        </div>
+        
+        <div class="box">
+          <span>Thu</span>
+          <img src="./assets/images/icon-partly-cloudy.webp" alt="">
+          
+          <div class="min-max-day">
+            <p class="min-temperature-day">20°</span>
+            <p class="max-temperature-day">25°</span>
+          </div>
+        </div>
+        
+        <div class="box">
+          <span>Fri</span>
+          <img src="./assets/images/icon-partly-cloudy.webp" alt="">
+          
+          <div class="min-max-day">
+            <p class="min-temperature-day">20°</span>
+            <p class="max-temperature-day">25°</span>
+          </div>
+        </div>
+        
+        <div class="box">
+          <span>Sat</span>
+          <img src="./assets/images/icon-partly-cloudy.webp" alt="">
+          
+          <div class="min-max-day">
+            <p class="min-temperature-day">20°</span>
+            <p class="max-temperature-day">25°</span>
+          </div>
+        </div>
+        
+        <div class="box">
+          <span>Sun</span>
+          <img src="./assets/images/icon-partly-cloudy.webp" alt="">
+          
+          <div class="min-max-day">
+            <p class="min-temperature-day">20°</span>
+            <p class="max-temperature-day">25°</span>
+          </div>
+        </div>
+        
+        <div class="box">
+          <span>Mon</span>
+          <img src="./assets/images/icon-partly-cloudy.webp" alt="">
+          
+          <div class="min-max-day">
+            <p class="min-temperature-day">20°</span>
+            <p class="max-temperature-day">25°</span>
+          </div>
+        </div>
+      </div>      
+    </article>
+    <!-- Fim Exib left (resumo diário, detalhes do dia, geral da semana) -->
+    
+    <!-- Início Exib right (detalhes por hora definido em um dia da semana) -->
+    <article class="exib-right">
+      <div class="title-right">
+        <h5>Hourly Forecast</h5>
+        <nav>
+          <span>Thuesday</span>
+          <img src="./assets/images/icon-dropdown.svg" alt="">
+          
+          <ul class="nav-list">
+            <li>Monday</li>
+            <li>Monday</li>
+            <li>Monday</li>
+            <li>Monday</li>
+          </ul>
+        </nav>
+      </div>
+      
+      <div class="list-hour-day">
+        <div class="item">
+          <img src="./assets/images/icon-overcast.webp" alt="">
+          <span class="hour">3 PM</span>
+          
+          <span class="grau-hour">20°</span>
+        </div>
+        
+        <div class="item">
+          <img src="./assets/images/icon-overcast.webp" alt="">
+          <span class="hour">3 PM</span>
+          
+          <span class="grau-hour">20°</span>
+        </div>
+        
+        <div class="item">
+          <img src="./assets/images/icon-overcast.webp" alt="">
+          <span class="hour">3 PM</span>
+          
+          <span class="grau-hour">20°</span>
+        </div>
+        
+        <div class="item">
+          <img src="./assets/images/icon-overcast.webp" alt="">
+          <span class="hour">3 PM</span>
+          
+          <span class="grau-hour">20°</span>
+        </div>
+        
+        <div class="item">
+          <img src="./assets/images/icon-overcast.webp" alt="">
+          <span class="hour">3 PM</span>
+          
+          <span class="grau-hour">20°</span>
+        </div>
+      </div>
+    </article>
+    
+  </main>
+  <!-- Fim Context -->
+  
+  
+</body>
+
+</html>
